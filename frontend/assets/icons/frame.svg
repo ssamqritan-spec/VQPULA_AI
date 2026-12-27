@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+<path d="M14 1H82L95 14V82L82 95H14L1 82V14Z" fill="#0b0b0f" stroke="#3a3d47" stroke-width="2"/>
+<path d="M16 6H80L90 16V80L80 90H16L6 80V16Z" fill="#0d0c11" stroke="#6e1e27" stroke-width="1.5"/>
+<path d="M1 30V14L14 1H30M66 95H82L95 82V66" fill="none" stroke="#ff2e3f" stroke-width="3"/>
+<path d="M82 2L94 14M2 82L14 94" stroke="#8b909d" stroke-width="2"/>
+</svg>

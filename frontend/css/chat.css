@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:grid;grid-template-columns:270px 1fr;background:#07070a;color:#eceaf0;overflow:hidden}
+aside{display:flex;flex-direction:column;gap:10px;padding:16px;background:#0d0c11;border-right:1px solid #2a2b34;min-height:0}
+a{color:#aaa7b5}
+button,input,textarea{font:inherit;color:inherit;background:#16151c;border:1px solid #2a2b34;border-radius:6px;padding:10px 12px}
+button{cursor:pointer}
+#new,#send{background:#a3121f;border-color:#ff2e3f}
+:focus-visible{outline:2px solid #ff2e3f}
+#list{overflow:auto;flex:1}
+#list button{display:block;width:100%;text-align:left;background:none;border:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#list button[aria-current]{background:#16151c;box-shadow:inset 3px 0 #ff2e3f}
+main{display:flex;flex-direction:column;min-width:0;min-height:0}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;border-bottom:1px solid #2a2b34}
+h1{font-size:1.2rem;margin:0}
+#log{flex:1;overflow:auto;padding:24px max(16px,calc(50% - 400px))}
+.msg{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;margin-bottom:18px}
+.user{background:#16151c;border-radius:10px;padding:10px 14px;width:fit-content;max-width:85%;margin-left:auto}
+.assistant{border-left:3px solid #ff2e3f;padding-left:14px}
+.error{color:#ff8a93}
+form{display:flex;gap:8px;padding:12px max(16px,calc(50% - 400px)) 20px}
+textarea{flex:1;resize:none}
+@media(max-width:700px){body{grid-template-columns:1fr;grid-template-rows:35% 65%}}

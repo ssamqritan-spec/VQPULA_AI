@@ -1,0 +1,31 @@
+AD-X / UNIVERSE X — FRONTEND BUILD PROMPT
+
+Build a complete, polished, responsive frontend for AD-X, a Global Marketing Intelligence and Distribution Command Centre. Use plain HTML5, CSS3 and vanilla JavaScript. Deliver separate index.html, styles.css and app.js files, with an assets folder and a clear README. Do not use React, Vue, Angular, Tailwind, a build system or a backend unless specifically requested.
+
+VISUAL DIRECTION
+Create a dark, intimidating but professional industrial command interface: black graphite surfaces, charcoal panels, restrained crimson/red lighting, subtle steel texture, thin technical borders, controlled red glows, and occasional muted blue/green status indicators. The mood should feel like a sophisticated fictional spacecraft operations console from “Universe X”, not a game HUD and not an exaggerated hacker cliché. Prioritise legibility, spacing, alignment and information hierarchy.
+
+COMMANDER
+Use the supplied robotic Commander reference image as the central identity. Keep the face prominent in the Commander Core panel, with a subtle circular technical halo, restrained scan-line detail and a clear label “THE COMMANDER”. Include a response display, voice visualiser and speak control. If browser speech synthesis is available, allow the response to be read aloud; never pretend lip-sync exists unless an actual avatar animation system is connected.
+
+TYPOGRAPHY
+Use Space Grotesk for titles and prominent labels, Manrope for interface/body text, and IBM Plex Mono for technical metadata, timestamps and system labels. Provide sensible system fallbacks. Avoid excessive all-caps in body copy.
+
+LAYOUT
+- Fixed left navigation: Dashboard, Campaigns, Communities, Analytics, Bot Workforce, Chat History, AI Wheels, Integrations, Settings and System Logs.
+- Top bar: AD-X identity, breadcrumb, system status, core status, notifications and administrator profile.
+- Overview metric cards: active campaigns, communities discovered, posts distributed and estimated reach.
+- Main command area: large central Commander panel; bot workforce panel; active campaign panel.
+- Bot workforce must show exactly five agents: COMMANDER, HUNTER, CAMPAIGN MANAGER, DISTRIBUTOR and SENTINEL, each with role, status and progress.
+- Lower dashboard: AI Thinking Wheel with Research, Analyse, Optimise and Execute stages; chat history; global reach visual; performance chart; system status.
+- Bottom command console: text input, execute button and optional microphone control.
+- Responsive behaviour: desktop multi-column grid, tablet two-column layout and mobile single-column layout with collapsible sidebar.
+
+FUNCTIONALITY
+Implement working frontend interactions: active navigation state, local command submission, sample Commander responses, local chat history, clear/export chat log, pause/resume/stop campaign demo controls, performance period selector, toast notifications, browser speech output and optional browser speech recognition. Clearly mark this as a local simulation and never imply sample figures are live. Use accessible labels, keyboard-friendly controls and semantic HTML.
+
+ENGINEERING
+Keep HTML, CSS and JavaScript separate. Use CSS variables, reusable classes, responsive breakpoints and clean, commented JavaScript. Do not add fake API calls. Add clearly marked integration points for future AD-X backend endpoints and WebSocket events. Do not implement unsolicited mass messaging, scraping private communities, joining groups without permission, or bypassing platform rules. All publishing must eventually use authorised platform APIs and server-side approval/rate-limit checks.
+
+DELIVERABLE
+Return the complete runnable frontend project, not a screenshot and not fragments. Include the Commander image asset if provided, a README with local run instructions, and a ZIP archive of the entire project. Test the files for basic syntax and archive integrity before delivery.

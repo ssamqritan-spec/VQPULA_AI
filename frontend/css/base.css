@@ -1,0 +1,29 @@
+/* Tokens, fonts, reset. Everything is sized in rem so the whole UI scales with the screen. */
+@font-face{font-family:'ADX Plex';src:url('../assets/fonts/IBMPlexMono-Regular.ttf');font-weight:100 500}
+@font-face{font-family:'ADX Plex';src:url('../assets/fonts/IBMPlexMono-Bold.ttf');font-weight:600 900}
+@font-face{font-family:'ADX Work';src:url('../assets/fonts/WorkSans-Regular.ttf');font-weight:100 500}
+@font-face{font-family:'ADX Work';src:url('../assets/fonts/WorkSans-Bold.ttf');font-weight:600 900}
+@font-face{font-family:'ADX Outfit';src:url('../assets/fonts/Outfit-Bold.ttf');font-weight:100 900}
+:root{
+  --bg:#07070a;--panel:#0d0c11;--raise:#16151c;--steel:#3a3d47;--line:#2a2b34;
+  --red:#ff2e3f;--crimson:#a3121f;--red-soft:#ff6b76;--edge:#6e1e27;
+  --text:#f6f7f9;--muted:#b9bdc8;--dim:#9297a5;
+  --green:#3fe08f;--blue:#5fb0ff;--amber:#ffb24a;
+  --display:'Space Grotesk','ADX Outfit',system-ui,sans-serif;
+  --body:'Manrope','ADX Work',system-ui,sans-serif;
+  --mono:'IBM Plex Mono','ADX Plex',ui-monospace,monospace;
+  --gap:.7rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:15px;scrollbar-color:var(--edge) var(--bg)}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#2a0a10 0,transparent 55%),var(--bg);color:var(--text);font:600 .93rem/1.45 var(--body);min-width:320px;overflow-x:hidden}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-family:var(--display);font-weight:700}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}
+a{color:inherit;text-decoration:none}
+small{font-size:.86rem}
+:focus-visible{outline:2px solid var(--red-soft);outline-offset:2px}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:fixed;left:1rem;top:-5rem;background:var(--red);padding:.6rem 1rem;z-index:99}.skip:focus{top:1rem}
+.ic{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round;flex:none}
